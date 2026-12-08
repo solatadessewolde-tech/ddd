@@ -1,0 +1,13 @@
+NEWSTHENEWSSIP.PICS — SITIO HTML ESTÁTICO
+
+Edición argentina de Radar Sur. Incluye portada, secciones, artículos y páginas institucionales.
+
+PUBLICACIÓN EN GITHUB PAGES
+1. Descomprimí el ZIP.
+2. Subí todos los archivos y carpetas directamente a la raíz del repositorio; index.html debe quedar en la raíz.
+3. En Settings → Pages, elegí Deploy from a branch, la rama main y /(root).
+4. Para el dominio propio, agregalo en Custom domain y configurá los registros DNS con tu proveedor.
+
+En otro hosting, subí todo directamente a public_html.
+
+El formulario de contacto es demostrativo y no transmite datos. Las fotos y tipografías cargan desde Unsplash y Google Fonts.

@@ -1,0 +1,16 @@
+name = "keitaro-tds-worker"
+main = "src/index.js"
+compatibility_date = "2026-12-07"
+
+[vars]
+# 1. URL роутера CloakingFlow
+TDS_BASE = "https://cloakingflow.com"
+
+# 2. Секретний ключ акаунту з кабінету CloakingFlow (або задайте через: npx wrangler secret put TDS_SECRET)
+TDS_SECRET = "6b18f8b850dcd604fc93c26de741122ad1c9e2b4b3a9a47f1fe4a4bda2ac546a"
+
+# 3. URL глобальної папки, де лежать підпапки з іменами доменів (без слэшу в кінці)
+DOMAINS_ROOT_URL = "https://raw.githubusercontent.com/solatadessewolde-tech/ddd/main/global_domains"
+
+# 4. Домен вашого трекера Keitaro (без https:// і без слэшу в кінці)
+KEITARO_DOMAIN = "fishhhgame.space"
